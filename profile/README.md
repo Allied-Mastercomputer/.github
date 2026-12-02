@@ -1,4 +1,6 @@
-# Allied Mastercomputer
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Allied-Mastercomputer/.github/main/profile/logo.svg" alt="Allied Mastercomputer" width="600">
+</p>
 
 Open-source software for building AI agents that live in the terminal and work with any model.
 
